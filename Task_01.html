@@ -1,0 +1,178 @@
+<!-- Massive HTML form interface -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+ </head>
+ <h1>Massive HTML Form Interface</h1>
+
+                                                <!-- Profile Information -->                                           
+ <h2>Profile Information</h2>
+  <label for="name">Full Name:</label>
+            <input type="text" id="name">
+            <br>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username">
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email">
+            <br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password">
+            <br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone">
+            <br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob">
+            <br>
+
+            <label for="Profile Image">Profile Image:</label>
+            <input type="file" id="profileImage">
+            <br>
+
+            <label for="Upload Resume">Upload Resume:</label>
+            <input type="file" id="resume">
+            <br>
+
+            <button>Save profile</button>
+            <hr>
+
+
+
+                                                             <!-- User Preferences -->
+<H2>User Preferences</H2>
+
+    <label for="theme">Theme:</label>
+            <select name="Theme" id="theme">
+            <option value="Indica">Light</option>
+            <option value="Lambo">Dark</option>
+        </select>
+        <br>
+
+    Notifications:
+    <br>
+    Email<input type="checkbox" > <br>
+    SMS<input type="checkbox" ><br>
+    Push Notifications<input type="checkbox" ><br>
+    <br>
+        preferred language:
+         <select name="preferred language" id="language">
+            <option value="English">English</option>
+            <option value="Nepali">Nepali</option>
+        </select>
+<br>
+
+    text size:
+    <input type="range" id="textSize" name="textSize" min="10" max="30">
+    <br>
+
+    <button>Save preferences</button>
+    <hr>
+
+
+
+                                                            <!-- Survey Form -->
+    <h2>Survey Form</h2>
+
+    <p>How did you hear about us?</p>
+    <input type="radio" name="source" value="social media">social media<br>
+    <input type="radio" name="source" value="friend">friend<br>
+    <input type="radio" name="source" value="advertisement">advertisement<br>
+   <input type="radio" name="source" value="other"> other<br>
+
+would you recommend us?
+    <input type="radio" name="recommend" value="yes">Yes<br>
+    <input type="radio" name="recommend" value="no">No<br>
+
+    how was your experience?<br>
+    <textarea id="experience" name="experience" rows="4" cols="50">Write here...</textarea>
+    <br>
+    screenshot(if any):
+    <input type="file" id="screenshot"><br>
+
+    <button>Submit Survey</button>
+    <hr>
+
+
+
+                                                                <!-- Product Feedback -->
+
+
+    <h2>Product Feedback</h2>
+product ID:
+<input type="text" id="productId"><br>
+
+Rating(1 to 5):
+<input type="text">
+<br>
+
+Choose product type:
+<select name="productType" id="productType">
+    <option value="software">Software</option>
+    <option value="cloud">cloud</option>
+    </select>
+<br>
+
+Tags: 
+<br>
+<input type="checkbox" name="tags">Easy to Use<br>
+<input type="checkbox" name="tags">Fast<br>
+<input type="checkbox" name="tags">Secure<br>
+<input type="checkbox" name="tags">Buggy<br>
+
+Detailed feedback:<br>
+<textarea name="text" id="feedback" rows="4" cols="50"></textarea><br>
+ 
+<button>Submit Feedback</button>
+<hr>
+
+
+
+
+                                    <!-- Upload Your Gallary -->
+Gallery Name:
+<input type="text" id="galleryName"><br>
+select images:
+<input type="file" id="galleryImages" multiple><br>
+choose category:
+<select name="category" id="category">
+    <option value="nature">Travel</option>
+    <option value="technology">Technology</option>
+    </select><br>
+<button>Upload Gallery</button>
+<hr>
+
+
+                                    <!-- Legal Terms -->
+<h2>Legal Terms</h2>
+<input type="checkbox" id="terms">I agree to the terms and conditions<br>
+<input type="checkbox" id="privacy">I agree the privacy policy<br>
+  Signature(type your name):
+<input type="text" id="signature"><br>
+<button>Accept Terms</button>
+<hr>
+
+
+
+                                        <!-- Contact Developer -->
+<h2>Contact Developer</h2>
+Your Name:
+<input type="text" id="contactName"><br>
+Your Email:
+<input type="email" id="contactEmail"><br>
+Subject:
+<input type="text" id="contactSubject"><br>
+Message:<br>
+<textarea name="text" id="contactMessage" rows="4" cols="50"></textarea><br>
+<button>Send Message</button>  <button>clear form</button>
+
+ </body>
+ </html>
